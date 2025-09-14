@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make & Share</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="manifest" href="assets/site.webmanifest">
+    <link rel="mask-icon" href="assets/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" href="https://use.typekit.net/ebn8dif.css">
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__title"><a href="/index.html">Make <span class="pink">&</span> Save</a></h1>
+        <nav class="header__nav">
+            <ul class="menu">
+                <li class="menu__item"><a href="index.html#tips">Besparingstips</a></li>
+                <li class="menu__item"><a href="index.html#share">Deel je tip</a></li>
+                <li class="menu__item"><a href="index.html#challenge">Challenge</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container__main-footer">
+        <main>
+            <div class="container__main">
+                <form class="form" action="/tekst" method="post">
+                    <div class="form__input">
+                        <div class="form__info">
+                            <h2>Contactinfo</h2>
+                            <ul>
+                                <li class="info__firstname">
+                                    <label for="first-name">Voornaam</label>
+                                    <input type="text" id="first-name" name="first-name">
+                                </li>
+                                <li class="info__lastname">
+                                    <label for="last-name">Achternaam</label>
+                                    <input type="text" id="last-name" name="last-name">
+                                </li>
+                                <li class="info__email">
+                                    <label for="mail">Email</label>
+                                    <input type="email" id="mail" name="email">
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="form__tip">
+                            <h2>Besparingstip</h2>
+                            <ul>
+                                <li class="tip__tip">
+                                    <label for="tip">Hoe noemt je tip?</label>
+                                    <input type="text" id="tip" name="tip">
+                                </li>
+                                <li class="tip__img">
+                                    <label for="img">Voeg een afbeelding toe</label>
+                                    <input type="image" alt="voeg een afbeelding toe" id="img" name="img">
+                                </li>
+                                <li class="tip__explain">
+                                    <label for="explain">Leg je tip uit</label>
+                                    <textarea id="explain" name="explain"></textarea>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <ul class="form__button">
+                            <li class="button">
+                                <button class="button--send" type="submit"><span>Verzend tip</span></button>
+                            </li>
+                            <li class="button button--back">
+                                <button class="button--back" type="submit"><span>Keer terug</span></button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="container container--grid-white container__button"></div>
+                </form>
+            </div>
+
+        </main>
+        <footer class="footer">
+            <div class="container container__footer1"> <!--container--square-black-->
+                <p class="footer__content">
+                    Het gat in je hand is het dicht?
+                </p>
+                <div class="footer__img">
+                    <img src="assets/footer_img.png" alt="" width="675" height="800">
+                </div>
+                <div class="footer__background">
+                </div>
+            </div>
+            <div class="container container__footer2"> <!-- container--square-black -->
+                <div class="footer__contact">
+                    <h2 class="contact__title">Contact</h2>
+                    <ul class="contact__menu">
+                        <li class="menu__item"><a href="https://www.instagram.com/janaelst.be/">Instagram</a></li>
+                        <li class="menu__item"><a href="mailto:hallo@makeandsave.com">hallo@makeandsave.com</a></li>
+                    </ul>
+                </div>
+                <nav class="footer__nav">
+                    <ul class="nav__menu">
+                        <li class="menu__item"><a href="index.html">Home</a></li>
+                        <li class="menu__item"><a href="index.html#tips">Besparingstips</a></li>
+                        <li class="menu__item"><a href="index.html#share">Deel je tip</a></li>
+                        <li class="menu__item"><a href="index.html#challenge">Challenge</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__logo">
+                    <img src="assets/footer_logo.png" alt="" width="405" height="223">
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

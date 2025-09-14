@@ -1,0 +1,212 @@
+:root {
+    --space: 2.8125rem;
+    /* 45 PX */
+
+    --color-white: #FFF;
+    --color-black: #000;
+    --color-orange: #A95E18;
+    --color-pink: #D9AEC2;
+    --color-blue: #004050;
+
+    --color-orange-sec: #EEDFD1;
+    --color-blue-sec: #CCD9DC;
+    --color-pink-sec: #F7EFF3;
+
+    --lijndikte-0: 0.5px;
+    --lijndikte-1: 1px;
+    --lijndikte-2: 2px;
+
+    --font-size-xxxs: calc(var(--space)*0.3);
+    --font-size-xxs: calc(var(--space)*0.4);
+    --font-size-xs: calc(var(--space)*0.66);
+    --font-size-s: calc(var(--space)*0.90);
+    --font-size-m: calc(var(--space)*1.2);
+    --font-size-l: calc(var(--space)*1.6);
+    --font-size-xl: calc(var(--space)*2.2);
+    --font-size-xxl: calc(var(--space)*3.8);
+}
+
+h2 {
+    font-family: futura-pt-condensed, sans-serif;
+    font-size: var(--font-size-xl);
+    text-align: left;
+    line-height: calc(var(--space)*3);
+    font-weight: 800;
+}
+
+input,
+label,
+textarea {
+    border: none;
+    background-color: var(--color-white);
+    outline: var(--lijndikte-2) solid var(--color-black);
+    outline-offset: calc(var(--lijndikte-2)*-0.5);
+}
+
+label {
+    line-height: calc(var(--space));
+    color: var(--color-white);
+
+    background-color: var(--color-black);
+}
+
+input {
+    line-height: calc(var(--space)*1.5);
+}
+
+.form {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: calc(var(--space)*4);
+}
+
+.form__input {
+    margin-top: var(--space);
+    margin-left: var(--space);
+
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--space)*2);
+}
+
+.form__info ul,
+.form__tip ul {
+    display: grid;
+    grid-template-columns: calc(var(--space)*9) calc(var(--space)*9);
+    grid-template-rows: calc(var(--space)*2.5) calc(var(--space)*2.5);
+
+    column-gap: var(--space);
+    row-gap: var(--space);
+}
+
+.form__info {
+    color: var(--color-pink);
+}
+
+.form__info ul li label {
+    background-color: var(--color-pink);
+    outline-color: var(--color-pink);
+}
+
+.form__info ul li input {
+    outline-color: var(--color-pink);
+}
+
+.form__tip {
+    color: var(--color-orange);
+}
+
+.form__tip ul li label {
+    background-color: var(--color-orange);
+    outline-color: var(--color-orange);
+}
+
+.form__tip ul li input,
+.form__tip ul li textarea {
+    outline-color: var(--color-orange);
+}
+
+.info__email {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.form__info ul>li,
+.form__tip ul>li {
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+}
+
+.form__tip ul {
+    display: grid;
+    grid-template-columns: calc(var(--space)*9) calc(var(--space)*9);
+    grid-template-rows: calc(var(--space)*2.5) calc(var(--space)*5.5);
+
+    column-gap: var(--space);
+    row-gap: var(--space);
+}
+
+.tip__img {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+}
+
+.tip__explain {
+    grid-row: 1 / span 3;
+}
+
+textarea {
+    height: calc(var(--space)*8);
+}
+
+.tip__img input {
+    height: calc(var(--space)*4.5);
+
+}
+
+.form__button {
+    align-self: end;
+
+    padding-left: calc(var(--space)*0.5);
+    width: 50%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+
+    column-gap: var(--space);
+    margin-top: calc(var(--space)*-2);
+}
+
+.button {
+    outline: var(--lijndikte-2) solid var(--color-orange);
+    outline-offset: calc(var(--lijndikte-2)*-0.5);
+
+    background-color: var(--color-orange);
+    padding: 0 calc(var(--space)*0.50);
+}
+
+.button--back {
+    background-color: var(--color-white);
+}
+
+.button--back>span {
+    color: var(--color-orange);
+}
+
+button {
+    border: none;
+    background-color: var(--color-orange);
+
+    text-align: center;
+}
+
+button>span {
+    font-family: futura-pt-bold, sans-serif;
+    font-size: var(--font-size-xxs);
+    font-weight: 700;
+    text-transform: uppercase;
+
+    color: var(--color-white);
+
+    line-height: var(--space);
+}
+
+.container__button {
+    width: calc(var(--space)*11);
+    height: calc(var(--space)*27);
+}
+
+/************* transitions **************************/
+.button,
+button {
+    transition: background-color 0.1s ease-out;
+}
+
+.button:hover,
+.button:hover>button {
+    background-color: var(--color-orange-sec);
+}
